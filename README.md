@@ -95,7 +95,7 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          dart pub global activate flutter_dep_matrix 0.1.0
+          dart pub global activate flutter_dep_matrix 0.1.1
           dart pub global run flutter_dep_matrix compare \
             --base "$BASE_SHA" \
             --candidate HEAD \

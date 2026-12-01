@@ -1,6 +1,6 @@
 name: flutter_dep_matrix
 description: Compare Pub dependency resolution before and after a Flutter app change across installed SDKs.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/DevWahabBaloch/flutter_dep_matrix
 issue_tracker: https://github.com/DevWahabBaloch/flutter_dep_matrix/issues
 topics:

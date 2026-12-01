@@ -1,3 +1,7 @@
+## 0.1.1
+
+- Expand the README with a quick start, real solver output, a GitHub Actions workflow, and troubleshooting.
+
 ## 0.1.0
 
 - Compare Flutter Pub resolution before and after a change across installed SDKs.
