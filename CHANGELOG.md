@@ -1,3 +1,7 @@
+## 0.1.2
+
+- Add a Pub.dev example with a quick start and a reproducible dependency conflict.
+
 ## 0.1.1
 
 - Expand the README with a quick start, real solver output, a GitHub Actions workflow, and troubleshooting.

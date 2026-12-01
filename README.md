@@ -38,7 +38,7 @@ SDK 1: Flutter 3.41.9 / Dart 3.11.5 · regression
 
 After the candidate accepts the SDK pin, the same comparison reports `resolved → resolved` and exits with `0`.
 
-To replay both runs from a clone of this repository, run `dart pub get` and `dart run example/demo.dart`. In VS Code, select **Tasks: Run Task → Dependency Matrix: run Flutter demo**. The demo creates a temporary Git repository and writes both runs to `build/demo/`. Pass Flutter executable paths to the demo if it can't find your SDK.
+See the [example walkthrough](https://github.com/DevWahabBaloch/flutter_dep_matrix/tree/main/example) for the complete comparison. To replay both runs from a clone of this repository, run `dart pub get` and `dart run example/demo.dart`. In VS Code, select **Tasks: Run Task → Dependency Matrix: run Flutter demo**. The demo creates a temporary Git repository and writes both runs to `build/demo/`. Pass Flutter executable paths to the demo if it can't find your SDK.
 
 ## Resolution modes
 
@@ -95,7 +95,7 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          dart pub global activate flutter_dep_matrix 0.1.1
+          dart pub global activate flutter_dep_matrix 0.1.2
           dart pub global run flutter_dep_matrix compare \
             --base "$BASE_SHA" \
             --candidate HEAD \
